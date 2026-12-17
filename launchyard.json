@@ -1,0 +1,84 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Pearl Desk",
+    "slug": "pearl-desk",
+    "genre": "workflow",
+    "seed": 268529225,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "note_vault",
+        "name": "Note Vault",
+        "desc": "Tagged quick-capture notes"
+      },
+      "query": {
+        "slot": "query",
+        "id": "fuzzy_search",
+        "name": "Substring Search",
+        "desc": "Case-insensitive keyword lookup"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "markdown_store",
+        "name": "Markdown Ledger",
+        "desc": "Plain-text Markdown table file",
+        "extra": {
+          "file": "items.md"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "sharp",
+        "name": "Sharp Panels",
+        "desc": "Square panels and strong type",
+        "extra": {
+          "font": "\"Helvetica Neue\", Arial, sans-serif",
+          "pad": "12px",
+          "radius": "2px",
+          "weight": "700"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "paper_warm",
+        "name": "Paper Warm",
+        "desc": "Amber on warm paper",
+        "extra": {
+          "accent": "#B45309",
+          "bg": "#FFFBEB",
+          "danger": "#B91C1C",
+          "text": "#3B2F1E"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 18,
+      "list_limit": 59,
+      "tag_max": 17,
+      "title_max": 72,
+      "tone_shift": 4
+    },
+    "description": "Pearl Desk is a workflow helper built in Rust that keeps a list of Note Vault in a Markdown Ledger file and finds them with Substring Search. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "375ad9fbc7bef7f61e1b46ec6bfb2014b2bd6ae484d48a5b97475f888e54aec9",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    ".gitignore",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
